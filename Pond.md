@@ -1,6 +1,3 @@
-## **About**
-Pond is a C framework to develop games with on windows. 
-
 ## **Documentation**
 
 ### **How to get started**
