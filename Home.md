@@ -15,6 +15,8 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 - _col: the colour of the pixel
 - returns: 1 if successful
 
+***
+
 `int Pond_DrawLine(int _x1, int _y1, int _x2, int _y2, Pond_Colour _col)`
 #### Renders a pixel at x and y with colour to the screen.
 - _x1: the x-pos of 1. coordinate of line
