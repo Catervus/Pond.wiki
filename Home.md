@@ -6,7 +6,7 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 ## **Rendering**
 
-### **Images & Sprites**
+### **Shapes**
 
 `int Pond_DrawPixel(int _x, int _y, Pond_Colour _col)`
 #### Renders a pixel at x and y with colour to the screen.
@@ -26,9 +26,20 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 - _col: the colour of the line
 - returns: 1 if successful
 
+***
+
+`int Pond_DrawPolygon(Pond_Vector2Int _points[], int _arraysize, Pond_Colour _col)`
+#### Renders a polygon by drawing lines between passes points. 
+- _points: the points to be connected by lines
+- _arraysize: the amounts of points
+- _col: the colour of the polygon line
+- returns: 1 if successful
+
+***
 
 
-### **Shapes**
+
+### **Images & Sprites**
 Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum.
 
 Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum.
