@@ -8,7 +8,7 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 ### **Shapes**
 
-#### Draw Pixel
+#### Pixel
 `int Pond_DrawPixel(int _x, int _y, Pond_Colour _col)`
 -  **Renders a pixel at x and y with colour to the screen.**
 - _x: the x-pos of the pixel to render
@@ -18,8 +18,9 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 ***
 
+#### Line
 `int Pond_DrawLine(int _x1, int _y1, int _x2, int _y2, Pond_Colour _col)`
-#### Renders a pixel at x and y with colour to the screen.
+- **Renders a pixel at x and y with colour to the screen.**
 - _x1: the x-pos of 1. coordinate of line
 - _y1: the y-pos of 1. coordinate of line
 - _x2: the x-pos of 2. coordinate of line
@@ -29,8 +30,9 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 ***
 
+#### Polygon
 `int Pond_DrawPolygon(Pond_Vector2Int _points[], int _arraysize, Pond_Colour _col)`
-#### Renders a polygon by drawing lines between passes points. 
+- **Renders a polygon by drawing lines between passes points.**
 - _points: the points to be connected by lines
 - _arraysize: the amounts of points
 - _col: the colour of the polygon line
