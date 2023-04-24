@@ -37,6 +37,16 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 ***
 
+int Pond_DrawRect(int _x1, int _y1, int _x2, int _y2, Pond_Colour _col, bool _fill)
+
+##### Renders a rectangle by giving top-left and bottom-right coordinates with colour to the screen.
+
+- _x1: the x-pos of 1. coordinate of line
+- _y1: the y-pos of 1. coordinate of line
+- _x2: the x-pos of 2. coordinate of line
+- _y2: the y-pos of 2. coordinate of line
+- _col: the colour of the line
+- returns: 1 if successful
 
 
 ### **Images & Sprites**
