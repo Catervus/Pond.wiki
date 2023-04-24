@@ -7,9 +7,13 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 ## **Rendering**
 
 ### **Images & Sprites**
-Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum.
 
-Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum.
+# Renders a pixel at x and y with colour to the screen.
+_x: the x-pos of the pixel to render
+_y: the y-pos of the pixel to render
+_col: the colour of the pixel
+returns: 1 if successful
+int Pond_DrawPixel(int _x, int _y, Pond_Colour _col)
 
 
 ### **Shapes**
