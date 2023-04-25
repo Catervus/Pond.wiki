@@ -93,9 +93,10 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 - returns: 1 if successful
 
 ***
+
+#### Draw Texture
 `int Pond_DrawTexture(Pond_Texture* _tex, int _x, int _y, float _xscale, float _yscale, int _alpha)`
 - **Draws a texture at passed coordinates with passed scale. The texture will be drawn with its top-left corner at passed coordinates.
-#### Draw Texture
 - _tex: the Pond_Texture to draw
 - _x: x-pos of the left side of the texture
 - _y: y-pos of the top side of the texture
@@ -106,6 +107,62 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 ***
 
+#### Draw Texture
+`int Pond_DrawTexturePortion(Pond_Texture* _tex, Pond_Rect _portion, int _x, int _y, float _xscale, float _yscale, int _alpha)`
+- **Draws a portion of a texture at passed coordinates with passed scale. The texture will be drawn with its top-left corner at passed coordinates.
+- _tex: the Pond_Texture to draw
+- _portion: the portion of the texture as a Pond_Rect
+- _x: x-pos of the left side of the texture
+- _y: y-pos of the top side of the texture
+- _xscale: x-scale to draw the texture with
+- _yscale: the y scale to draw the texture with
+- _alpha: alpha value to draw the texture with (ranges 0-255)
+- returns: 1 if successful
 
+***
+
+#### Draw Texture Advanced
+`int Pond_DrawTextureAdvanced(Pond_Texture* _tex, Pond_Rect _portion, int _x, int _y, float _xscale, float _yscale, Pond_Colour _colourtint, int _rotationangle, Pond_Vector2Int _rotation)`
+- **Draws a portion of a texture at passed coordinates with passed scale, colour tint and rotation around anchor. The texture will be drawn with its top-left corner at passed coordinates. The rotation rotates clockwise around the anchor, which is a position dependent on the top-left of the texture.
+- _tex: the Pond_Texture to draw
+- _portion: the portion of the texture as a Pond_Rect
+- _x: x-pos of the left side of the texture
+- _y: y-pos of the top side of the texture
+- _xscale: x-scale to draw the texture with
+- _yscale: y-scale to draw the texture with
+- _colourtint: colour tint of the texture (ranges 0-255)
+- _rotationangle: rotation angle to draw
+- _rotationanchor: anchor to rotate around as Pond_Vector2Int
+- returns: 1 if successful
+
+***
+
+#### Init Sprite
+`Pond_Sprite* Pond_InitSprite(Pond_Texture* _p_texture)`
+- **Allocates a Pond_Sprite in memory and returns the pointer (can be freed with Pond_FreeSprite). Pond_Sprite has the passed texture as texture-data.**
+- _p_texture: the texture the Pond_Sprite should have
+- returns: allocated Pond_Sprite
+
+***
+
+#### Free Sprite
+`int Pond_FreeSprite(Pond_Sprite* _p_sprite)`
+- **Frees passed Pond_Sprite from memory. This function should be used over manual freeing!**
+- _p_sprite: the Pond_Sprite to free
+- returns: 1 if successful
+
+***
+
+#### Draw Sprite
+`int Pond_DrawSprite(Pond_Sprite* _tex, int _x, int _y, float _xscale, float _yscale)`
+- **Draws a sprite at passed coordinates with passed scale. The Sprite will be drawn with its top-left corner at passed coordinates. It is to note that Pond_Sprite saves data such as colour, rotation, sprite portion and if its flipped at it's axes.
+- _sprite: Pond_Sprite to draw
+- _x: x-pos of the left side of the sprite
+- _y: y-pos of the top side of the sprite
+- _xscale: x-scale of the sprite
+- _yscale: y-scale of the sprite
+- returns: 1 if successful
+
+***
 
 
