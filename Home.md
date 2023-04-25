@@ -85,3 +85,27 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 - returns: the pointer to allocated Pond_Texture
 
 ***
+
+#### Free Texture
+`int Pond_FreeTexture(Pond_Texture* _p_texture)`
+- **Frees passed texture from memory.**
+- _p_texture: the Pond_Texture to free
+- returns: 1 if successful
+
+***
+`int Pond_DrawTexture(Pond_Texture* _tex, int _x, int _y, float _xscale, float _yscale, int _alpha)`
+- **Draws a texture at passed coordinates with passed scale. The texture will be drawn with its top-left corner at passed coordinates.
+#### Draw Texture
+- _tex: the Pond_Texture to draw
+- _x: x-pos of the left side of the texture
+- _y: y-pos of the top side of the texture
+- _xscale: x-scale to draw the texture with
+- _yscale: the y scale to draw the texture with
+- _alpha: alpha value to draw the texture with (ranges 0-255)
+- returns: 1 if successful
+
+***
+
+
+
+
