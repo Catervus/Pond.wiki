@@ -75,6 +75,8 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 - _fill: true or 1 if the circle should be filled, false or 0 if not
 - returns: 1 if successful
 
+***
+
 ### **Images & Sprites**
 
 #### Load Texture
