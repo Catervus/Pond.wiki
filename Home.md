@@ -6,6 +6,25 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 ## **Rendering**
 
+#### Set Clear Colour
+`int Pond_SetRenderClearColour(Pond_Colour _col)`
+- **Sets the render clear colour. The Renderer clears the screen at the start of each frame with the clear colour.**
+- _col: colour to set as render clear colour
+- returns: 1 if successful
+
+***
+
+#### Get Colour
+`Pond_Colour Pond_GetColour(int _r, int _g, int _b, int _a)`
+- **Returns a Pond_Colour with given RGBA-values.**
+- _r: red value
+- _g": green value
+- _b": blue value
+- _a": alpha value
+- returns: the Pond_Colour
+
+***
+
 ### **Shapes**
 
 #### Pixel
@@ -136,6 +155,19 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 - _rotationangle: rotation angle to draw
 - _rotationanchor: anchor to rotate around as Pond_Vector2Int
 - returns: 1 if successful
+
+***
+
+#### Get Texture Size
+`Pond_Vector2Int Pond_GetTextureSize(Pond_Texture* _p_texture)`
+- **Returns the size of passed Pond_Texture as Pond_Vector2Int.**
+- _p_texture: Pond_Texture to get size of
+- returns: size of Pond_Texture as Pond_Vector2Int
+
+***
+
+#### Set Texture Scale Quality
+`int Pond_SetTextureScaleQuality(int _rendermode)`
 
 ***
 
