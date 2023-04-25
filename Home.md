@@ -96,7 +96,7 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 #### Draw Texture
 `int Pond_DrawTexture(Pond_Texture* _tex, int _x, int _y, float _xscale, float _yscale, int _alpha)`
-- **Draws a texture at passed coordinates with passed scale. The texture will be drawn with its top-left corner at passed coordinates.
+- **Draws a texture at passed coordinates with passed scale. The texture will be drawn with its top-left corner at passed coordinates.**
 - _tex: the Pond_Texture to draw
 - _x: x-pos of the left side of the texture
 - _y: y-pos of the top side of the texture
@@ -165,4 +165,10 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 ***
 
+#### Set Sprite Texture
+`int Pond_SetSpriteTexture(Pond_Sprite* _p_sprite, Pond_Texture* _p_texture)`
+- **Sets the texture-data of the passed Pond_Sprite to passed Pond_Texture**
+- _p_sprite: Pond_Sprite to change the texture-data of
+- _p_texture: the new texture-data of the Pond_Sprite
+- returns: 1 if successful
 
