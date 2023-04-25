@@ -123,7 +123,7 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 #### Draw Texture Advanced
 `int Pond_DrawTextureAdvanced(Pond_Texture* _tex, Pond_Rect _portion, int _x, int _y, float _xscale, float _yscale, Pond_Colour _colourtint, int _rotationangle, Pond_Vector2Int _rotation)`
-- **Draws a portion of a texture at passed coordinates with passed scale, colour tint and rotation around anchor. The texture will be drawn with its top-left corner at passed coordinates. The rotation rotates clockwise around the anchor, which is a position dependent on the top-left of the texture.
+- **Draws a portion of a texture at passed coordinates with passed scale, colour tint and rotation around anchor. The texture will be drawn with its top-left corner at passed coordinates. The rotation rotates clockwise around the anchor, which is a position dependent on the top-left of the texture.**
 - _tex: the Pond_Texture to draw
 - _portion: the portion of the texture as a Pond_Rect
 - _x: x-pos of the left side of the texture
@@ -155,7 +155,7 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 #### Draw Sprite
 `int Pond_DrawSprite(Pond_Sprite* _tex, int _x, int _y, float _xscale, float _yscale)`
-- **Draws a sprite at passed coordinates with passed scale. The Sprite will be drawn with its top-left corner at passed coordinates. It is to note that Pond_Sprite saves data such as colour, rotation, sprite portion and if its flipped at it's axes.
+- **Draws a sprite at passed coordinates with passed scale. The Sprite will be drawn with its top-left corner at passed coordinates. It is to note that Pond_Sprite saves data such as colour, rotation, sprite portion and if its flipped at it's axes.**
 - _sprite: Pond_Sprite to draw
 - _x: x-pos of the left side of the sprite
 - _y: y-pos of the top side of the sprite
