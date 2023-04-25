@@ -174,3 +174,45 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 - _p_texture: the new texture-data of the Pond_Sprite
 - returns: 1 if successful
 
+***
+
+#### Set Sprite Rectangle
+`int Pond_SetSpriteRect(Pond_Sprite* _p_sprite, int _x, int _y, int _w, int _h)`
+- **Sets the portion to draw of passed Pond_Sprite.**
+- _p_sprite: the Pond_Sprite to change
+- _x: x-coordinate of portion in texture
+- _y: y-coordinate of portion in texture
+- _w: width of portion in texture
+- _h: height of portion in texture
+- returns: 1 if successful
+
+***
+
+#### Set Sprite Colour
+`int Pond_SetSpriteColour(Pond_Sprite* _p_sprite, int _r, int _g, int _b, int _a)`
+- **Sets the colour of passed Pond_Sprite.**
+- _p_sprite: the Pond_Sprite to change
+- _r: red value
+- _g: green value
+- _b: blue value
+- _a: alpha value
+- returns: 1 if successful
+
+***
+
+#### Set Sprite Rotation
+`int Pond_SetSpriteRotation(Pond_Sprite* _p_sprite, double _rotationangle)`
+- **Sets the rotation angle of passed Pond_Sprite.**
+- _p_sprite: the Pond_Sprite to change
+- _rotationangle: new rotation angle
+- returns: 1 if successful
+
+***
+
+#### Set Sprite Rotation Anchor
+`int Pond_SetSpriteRotationAnchor(Pond_Sprite* _p_sprite, int _x, int _y)`
+- **Sets the rotation anchor of passed Pond_Sprite. Rotation of Pond_Sprite rotates around anchor.**
+- _p_sprite: the Pond_Sprite to change
+- _x: x-coordinate of the rotation anchor in texture of Pond_Sprite
+- _y: y-coordinate of the rotation anchor in texture of Pond_Sprite
+- returns: 1 if successful
