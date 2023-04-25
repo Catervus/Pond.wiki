@@ -25,6 +25,43 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 ***
 
+### Structs
+
+#### Pond_Texture
+`typedef struct Pond_Texture`
+`{`
+	`SDL_Texture* p_textureData;`
+
+`} Pond_Texture;`
+
+#### Pond_Sprite
+`POND_API typedef struct Pond_Sprite`
+`{`
+	`Pond_Texture* p_texture;`
+	
+	`Pond_Rect spriteRect;`
+
+	`Pond_Colour colour;`
+
+	`double rotationAngle;`
+	`Pond_Vector2Int rotationAnchor;`
+	`bool flipX;`
+	`bool flipY;`
+
+`} Pond_Sprite;`
+
+#### Pond_Rect
+POND_API typedef struct Pond_Rect
+{
+	int x;
+	int y;
+	int w;
+	int h;
+
+} Pond_Rect;
+
+***
+
 ### **Shapes**
 
 #### Pixel
