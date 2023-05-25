@@ -352,6 +352,20 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 ***
 
+#### Get Mouse Position On Game Window
+    Pond_Vector2Int Pond_GetMousePosition(void)
+**Gets the current mouse position relative to the game window's top-left corner.
+- returns: mouse position as Pond_Vector2Int
+
+***
+
+#### Get Mouse Position On Desktop
+    Pond_Vector2Int Pond_GetMousePositionDesktop(void)
+**Gets the current mouse position relative to the game window's top-left corner. This function is less efficient than Pond_GetMousePosition.
+- returns: mouse position as Pond_Vector2Int
+
+***
+
 ### Controller
 
 #### Get Controller Button State
