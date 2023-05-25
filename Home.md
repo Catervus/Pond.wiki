@@ -300,9 +300,11 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 ***
 
+### Keyboard
+
 #### Get Key State
     bool Pond_GetKey(Pond_KeyboardKey _key)
-**Checks if passed keyboard key is currently pressed or not. Will be true when the key is being held down.**
+**Checks if passed keyboard key is held down. Will be true when the key is being held down.**
 - _key: the keyboard key to check
 - return: true if key is pressed, false if not
 
@@ -324,9 +326,11 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 ***
 
+### Mouse
+
 #### Get Mouse Button State
     bool Pond_GetMouseButton(Pond_MouseButton _button)
-**Checks if passed mouse button is currently pressed or not. Will be true when the button is being held down.**
+**Checks if passed mouse button is held down. Will be true when the button is being held down.**
 - _key: the mouse button to check
 - returns: true if button is pressed, false if not
 
@@ -346,6 +350,30 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 - _button: the mouse button to check
 - returns: true if button has been released, false if not or if it has not been pressed
 
+***
 
+### Controller
+
+#### Get Controller Button State
+    bool Pond_GetControllerButton(Pond_ControllerButton _button)
+**Checks if passed controller button is held down. Does not check for continues pressing down.**
+- _key: the controller button to check
+- returns: true if button is pressed, false if not
+
+***
+
+#### Get Controller Button Down
+    bool Pond_GetControllerButtonDown(Pond_ControllerButton _button)
+**Checks if passed controller button has been pressed down. Does not check for continues pressing down.**
+- _button: the mouse button to check
+- returns: true if button is pressed, false if not
+
+***
+
+#### Get Controller Button Up
+    bool Pond_GetControllerButtonUp(Pond_ControllerButton _button)
+**Checks if passed controller button has been released after being pressed.**
+- _button: the controller button to check
+- returns: true if button is pressed, false if not
 
 
