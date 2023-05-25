@@ -8,7 +8,7 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 #### Set Clear Colour
     int Pond_SetRenderClearColour(Pond_Colour _col)
-- **Sets the render clear colour. The Renderer clears the screen at the start of each frame with the clear colour.**
+**Sets the render clear colour. The Renderer clears the screen at the start of each frame with the clear colour.**
 - _col: colour to set as render clear colour
 - returns: 1 if successful
 
@@ -16,7 +16,7 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 #### Get Colour
     Pond_Colour Pond_GetColour(int _r, int _g, int _b, int _a)
-- **Returns a Pond_Colour with given RGBA-values.**
+**Returns a Pond_Colour with given RGBA-values.**
 - _r: red value
 - _g": green value
 - _b": blue value
@@ -63,7 +63,7 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 #### Pixel
     int Pond_DrawPixel(int _x, int _y, Pond_Colour _col)
--  **Renders a pixel at x and y with colour to the screen.**
+**Renders a pixel at x and y with colour to the screen.**
 - _x: x position of the pixel to render
 - _y: y position of the pixel to render
 - _col: colour of the pixel
@@ -73,7 +73,7 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 #### Line
     int Pond_DrawLine(int _x1, int _y1, int _x2, int _y2, Pond_Colour _col)
-- **Renders a pixel at x and y with colour to the screen.**
+**Renders a pixel at x and y with colour to the screen.**
 - _x1: x position of 1. coordinate of line
 - _y1: y position of 1. coordinate of line
 - _x2: x position of 2. coordinate of line
@@ -85,7 +85,7 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 #### Polygon
     int Pond_DrawPolygon(Pond_Vector2Int _points[], int _arraysize, Pond_Colour _col)
-- **Renders a polygon by drawing lines between passed points.**
+**Renders a polygon by drawing lines between passed points.**
 - _points: the points to be connected by lines
 - _arraysize: amount of points
 - _col: colour of the polygon line
@@ -95,7 +95,7 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 #### Rectangle
     int Pond_DrawRect(int _x1, int _y1, int _x2, int _y2, Pond_Colour _col, bool _fill)
-- **Renders a rectangle by giving top-left and bottom-right coordinates with colour to the screen.**
+**Renders a rectangle by giving top-left and bottom-right coordinates with colour to the screen.**
 - _x1: x position of 1. coordinate of line
 - _y1: y position of 1. coordinate of line
 - _x2: x-pos of 2. coordinate of line
@@ -107,7 +107,7 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 #### Rectangle by dimensions
     int Pond_DrawRectByDimensions(int _x, int _y, int _w, int _h, Pond_Colour _col, bool _fill)
-- **Renders a rectangle by giving a coordinate, width and height values.**
+**Renders a rectangle by giving a coordinate, width and height values.**
 - _x: x position of the rectangle, corresponds to the top-left position of the rectangle
 - _y: y position of the rectangle, corresponds to the top-left position of the rectangle
 - _w: width of the rectangle
@@ -120,7 +120,7 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 #### Circle
     int Pond_DrawCircle(int _x, int _y, int _radius, Pond_Colour _col, bool _fill)
-- **Renders a circle around passed coordinate with passed radius and colour.**
+**Renders a circle around passed coordinate with passed radius and colour.**
 - _x: the x position of the circle center
 - _y: the y position of the circle center
 - _radius: radius of the circle
@@ -134,7 +134,7 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 #### Load Texture
     Pond_Texture* Pond_LoadTexture(char* _filepath, POND_TEXTURE_BLEND_MODE _blendmode)
-- **Loads a texture-file and returns a Pond_Texture pointer. Returned pointer is allocated in memory (can be freed with Pond_FreeTexture). Blendmode determines if texture should have a blur (Pixel Art should have no blending).**
+**Loads a texture-file and returns a Pond_Texture pointer. Returned pointer is allocated in memory (can be freed with Pond_FreeTexture). Blendmode determines if texture should have a blur (Pixel Art should have no blending).**
 - _filepath: filepath of the texture
 - _blendmode: blendmode of the texture
 - returns: the pointer to allocated Pond_Texture
@@ -143,7 +143,7 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 #### Free Texture
     int Pond_FreeTexture(Pond_Texture* _p_texture)
-- **Frees passed texture from memory.**
+**Frees passed texture from memory.**
 - _p_texture: the Pond_Texture to free
 - returns: 1 if successful
 
@@ -151,7 +151,7 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 #### Draw Texture
     int Pond_DrawTexture(Pond_Texture* _tex, int _x, int _y, float _xscale, float _yscale, int _alpha)
-- **Draws a texture at passed coordinates with passed scale. The texture will be drawn with its top-left corner at passed coordinates.**
+**Draws a texture at passed coordinates with passed scale. The texture will be drawn with its top-left corner at passed coordinates.**
 - _tex: the Pond_Texture to draw
 - _x: x-pos of the left side of the texture
 - _y: y-pos of the top side of the texture
@@ -164,7 +164,7 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 #### Draw Texture
     int Pond_DrawTexturePortion(Pond_Texture* _tex, Pond_Rect _portion, int _x, int _y, float _xscale, float _yscale, int _alpha)
-- **Draws a portion of a texture at passed coordinates with passed scale. The texture will be drawn with its top-left corner at passed coordinates.
+**Draws a portion of a texture at passed coordinates with passed scale. The texture will be drawn with its top-left corner at passed coordinates.**
 - _tex: the Pond_Texture to draw
 - _portion: the portion of the texture as a Pond_Rect
 - _x: x-pos of the left side of the texture
@@ -179,7 +179,7 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 #### Draw Texture Advanced
     int Pond_DrawTextureAdvanced(Pond_Texture* _tex, Pond_Rect _portion, int _x, int _y, float _xscale, float _yscale, Pond_Colour _colourtint, int 
                                   _rotationangle, Pond_Vector2Int _rotation)
-- **Draws a portion of a texture at passed coordinates with passed scale, colour tint and rotation around anchor. The texture will be drawn with its top-left corner at passed coordinates. The rotation rotates clockwise around the anchor, which is a position dependent on the top-left of the texture.**
+**Draws a portion of a texture at passed coordinates with passed scale, colour tint and rotation around anchor. The texture will be drawn with its top-left corner at passed coordinates. The rotation rotates clockwise around the anchor, which is a position dependent on the top-left of the texture.**
 - _tex: the Pond_Texture to draw
 - _portion: the portion of the texture as a Pond_Rect
 - _x: x-pos of the left side of the texture
@@ -195,7 +195,7 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 #### Get Texture Size
     Pond_Vector2Int Pond_GetTextureSize(Pond_Texture* _p_texture)
-- **Returns the size of passed Pond_Texture as Pond_Vector2Int.**
+**Returns the size of passed Pond_Texture as Pond_Vector2Int.**
 - _p_texture: Pond_Texture to get size of
 - returns: size of Pond_Texture as Pond_Vector2Int
 
@@ -208,7 +208,7 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 #### Init Sprite
      Pond_Sprite* Pond_InitSprite(Pond_Texture* _p_texture)
-- **Allocates a Pond_Sprite in memory and returns the pointer (can be freed with Pond_FreeSprite). Pond_Sprite has the passed texture as texture-data.**
+**Allocates a Pond_Sprite in memory and returns the pointer (can be freed with Pond_FreeSprite). Pond_Sprite has the passed texture as texture-data.**
 - _p_texture: the texture the Pond_Sprite should have
 - returns: allocated Pond_Sprite
 
@@ -216,7 +216,7 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 #### Free Sprite
     int Pond_FreeSprite(Pond_Sprite* _p_sprite)
-- **Frees passed Pond_Sprite from memory. This function should be used over manual freeing!**
+**Frees passed Pond_Sprite from memory. This function should be used over manual freeing!**
 - _p_sprite: the Pond_Sprite to free
 - returns: 1 if successful
 
@@ -224,7 +224,7 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 #### Draw Sprite
     int Pond_DrawSprite(Pond_Sprite* _tex, int _x, int _y, float _xscale, float _yscale)
-- **Draws a sprite at passed coordinates with passed scale. The Sprite will be drawn with its top-left corner at passed coordinates. It is to note that Pond_Sprite saves data such as colour, rotation, sprite portion and if its flipped at it's axes.**
+**Draws a sprite at passed coordinates with passed scale. The Sprite will be drawn with its top-left corner at passed coordinates. It is to note that Pond_Sprite saves data such as colour, rotation, sprite portion and if its flipped at it's axes.**
 - _sprite: Pond_Sprite to draw
 - _x: x-pos of the left side of the sprite
 - _y: y-pos of the top side of the sprite
@@ -236,7 +236,7 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 #### Set Sprite Texture
     int Pond_SetSpriteTexture(Pond_Sprite* _p_sprite, Pond_Texture* _p_texture)
-- **Sets the texture-data of the passed Pond_Sprite to passed Pond_Texture**
+**Sets the texture-data of the passed Pond_Sprite to passed Pond_Texture**
 - _p_sprite: Pond_Sprite to change the texture-data of
 - _p_texture: the new texture-data of the Pond_Sprite
 - returns: 1 if successful
@@ -245,7 +245,7 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 #### Set Sprite Rectangle
     int Pond_SetSpriteRect(Pond_Sprite* _p_sprite, int _x, int _y, int _w, int _h)
-- **Sets the portion to draw of passed Pond_Sprite.**
+**Sets the portion to draw of passed Pond_Sprite.**
 - _p_sprite: the Pond_Sprite to change
 - _x: x-coordinate of portion in texture
 - _y: y-coordinate of portion in texture
@@ -257,7 +257,7 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 #### Set Sprite Colour
     int Pond_SetSpriteColour(Pond_Sprite* _p_sprite, int _r, int _g, int _b, int _a)
-- **Sets the colour of passed Pond_Sprite.**
+**Sets the colour of passed Pond_Sprite.**
 - _p_sprite: the Pond_Sprite to change
 - _r: red value
 - _g: green value
@@ -269,7 +269,7 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 #### Set Sprite Rotation
     int Pond_SetSpriteRotation(Pond_Sprite* _p_sprite, double _rotationangle)
-- **Sets the rotation angle of passed Pond_Sprite.**
+**Sets the rotation angle of passed Pond_Sprite.**
 - _p_sprite: the Pond_Sprite to change
 - _rotationangle: new rotation angle
 - returns: 1 if successful
@@ -278,8 +278,16 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 #### Set Sprite Rotation Anchor
     int Pond_SetSpriteRotationAnchor(Pond_Sprite* _p_sprite, int _x, int _y)
-- **Sets the rotation anchor of passed Pond_Sprite. Rotation of Pond_Sprite rotates around anchor.**
+**Sets the rotation anchor of passed Pond_Sprite. Rotation of Pond_Sprite rotates around anchor.**
 - _p_sprite: the Pond_Sprite to change
 - _x: x-coordinate of the rotation anchor in texture of Pond_Sprite
 - _y: y-coordinate of the rotation anchor in texture of Pond_Sprite
 - returns: 1 if successful
+
+***
+
+#### Get Texture Size
+    Pond_Vector2Int Pond_GetTextureSize(Pond_Texture* _p_texture)
+**Returns the dimensions of passed Pond_Texture as Pond_Vector2Int**
+- _p_texture: the Pond_Texture
+- returns: size of Pond_Texture as Pond_Vector2Int
