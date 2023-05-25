@@ -292,9 +292,60 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 - _p_texture: the Pond_Texture
 - returns: size of Pond_Texture as Pond_Vector2Int
 
-
-***
-
 ***
 
 ## **Input**
+
+### Structs
+
+***
+
+#### Get Key State
+    bool Pond_GetKey(Pond_KeyboardKey _key)
+**Checks if passed keyboard key is currently pressed or not. Will be true when the key is being held down.**
+- _key: the keyboard key to check
+- return: true if key is pressed, false if not
+
+***
+
+#### Get Key Down
+    bool Pond_GetKeyDown(Pond_KeyboardKey _key)
+**Checks if passed keyboard key has been pressed down. Does not check for continues pressing down.**
+- _key: the keyboard key to check
+- return: true if key has been pressed down, false if not or when continuously pressing down
+
+***
+
+#### Get Key Up
+    bool Pond_GetKeyDown(Pond_KeyboardKey _key)
+**Checks if passed keyboard key has been released after being pressed.**
+- _key: the keyboard key to check
+- return: true if key has been pressed down, false if not or when continuously pressing down
+
+***
+
+#### Get Mouse Button State
+    bool Pond_GetMouseButton(Pond_MouseButton _button)
+**Checks if passed mouse button is currently pressed or not. Will be true when the button is being held down.**
+- _key: the mouse button to check
+- returns: true if button is pressed, false if not
+
+***
+
+#### Get Mouse Button Down
+    bool Pond_GetMouseButtonDown(Pond_MouseButton _button)
+**Checks if passed mouse button has been pressed down. Does not check for continues pressing down.**
+- _button: the mouse button to check
+- returns: true if button is pressed down, false if not or when continuously pressing down
+
+***
+
+#### Get Mouse Button Up
+    bool Pond_GetMouseButtonUp(Pond_MouseButton _button)
+**Checks if passed mouse button has been released after being pressed.**
+- _button: the mouse button to check
+- returns: true if button has been released, false if not or if it has not been pressed
+
+
+
+
