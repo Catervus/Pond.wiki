@@ -497,7 +497,7 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 	    int volume;
 
     } Pond_Sound;
-**Saves the data of a sound
+**Saves the data of a sound. To be used play Sounds.**
 
 ### Enums
 
