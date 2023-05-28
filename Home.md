@@ -519,6 +519,15 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 ### Enums
 
+#### POND_AUDIO_FILE_TYPE
+    typedef enum POND_AUDIO_FILE_TYPE
+    {
+	    POND_AUDIO_FILE_TYPE_WAV = 0,
+	    POND_AUDIO_FILE_TYPE_OGG,
+
+    } POND_AUDIO_FILE_TYPE;
+**Pond currently supports the sound filetypes WAV and OGG.**
+
 ***
 
 
