@@ -463,7 +463,22 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 **Gets the current joystick deadzone value.**
 - returns: current joystick deadzone value
 
+***
 
+#### Get Controller Count
+    int Pond_GetNumberOfControllers(void)
+**Returns the number of Controller registered.**
+- returns: number of registered controllers
+
+***
+
+### Make Controller Rumble
+    int Pond_ControllerRumble(int _msduration, float _lowfrequenceintensity, int _highfrequenceintensity)
+**When called gives feedback via controller rumble. Any successful call to this function will stop the current rumble effect. Calling this function with 0 intensity stops the current rumble effect.**
+- _msduration: the amount of time to rumble in Milliseconds (ms), min is 0 and max is 500
+- _lowfrequenceintensity: the intensity of the low frequence rumble, min is 0 and max is 100
+- _highfrequenceintensity: the intensity of the high frequence rumble, min is 0 and max is 100
+- returns: 1 if successful
 
 
 
