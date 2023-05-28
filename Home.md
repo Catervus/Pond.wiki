@@ -301,8 +301,8 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 ***
 
 ### Enums
-`**All Keyboard Keys**
-        typedef enum Pond_KeyboardKey
+**All Keyboard Keys**
+        `typedef enum Pond_KeyboardKey
         {
 	    POND_KEYBOARD_KEY_UNKNOWN_0 = 0,
 	    POND_KEYBOARD_KEY_UNKNOWN_1 = 1,
