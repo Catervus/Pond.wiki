@@ -497,7 +497,19 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 	    int volume;
 
     } Pond_Sound;
-**Saves the data of a sound. To be used play Sounds.**
+**Pond's data structure of a sound.**
+
+***
+
+#### Pond_Music
+    typedef struct Pond_Music
+    {
+	    Mix_Music* p_musicChunk;
+	    int volume;
+	    bool loop;
+
+    } Pond_Music;
+**Pond's data structure of a piece of music.**
 
 ### Enums
 
