@@ -484,5 +484,25 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 - _highfrequenceintensity: the intensity of the high frequence rumble, min is 0 and max is 100
 - returns: 1 if successful
 
+***
+
+## **Audio**
+
+### Structs
+
+#### Pond_Sound
+    typedef struct Pond_Sound
+    {
+	    Mix_Chunk* p_audioChunk;
+	    int volume;
+
+    } Pond_Sound;
+**Saves the data of a sound
+
+### Enums
+
+***
+
+
 
 
