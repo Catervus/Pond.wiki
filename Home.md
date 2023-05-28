@@ -354,15 +354,48 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 #### Get Mouse Position On Game Window
     Pond_Vector2Int Pond_GetMousePosition(void)
-**Gets the current mouse position relative to the game window's top-left corner.
+**Gets the current mouse position relative to the game window's top-left corner.**
 - returns: mouse position as Pond_Vector2Int
 
 ***
 
 #### Get Mouse Position On Desktop
     Pond_Vector2Int Pond_GetMousePositionDesktop(void)
-**Gets the current mouse position relative to the game window's top-left corner. This function is less efficient than Pond_GetMousePosition.
+**Gets the current mouse position relative to the game window's top-left corner. This function is less efficient than Pond_GetMousePosition.**
 - returns: mouse position as Pond_Vector2Int
+
+***
+
+#### Set Mouse Position On Game Window
+    int Pond_SetMousePosition(int _x, int _y)
+**Sets mouse position to passed coordinates relative to the game window.**
+- _x: the x coordinate to set the mouse position to
+- _y: the y coordinate to set the mouse position to
+- returns: 1 if successful
+
+***
+
+#### Set Mouse Position On Desktop
+    int Pond_SetMousePosition(int _x, int _y)
+**Sets mouse position to passed coordinates relative to the current desktop.**
+- _x: the x coordinate to set the mouse position to
+- _y: the y coordinate to set the mouse position to
+- returns: 1 if successful
+
+***
+
+#### Toggle Cursor
+    int Pond_ToggleCursor(bool _toggle)
+**Toggles the cursor by passed value. If passed true the cursor is shown, if false the cursor is hidden.**
+- _toggle: the boolean value deciding to set the cursor on or off
+- returns: 1 if successful1
+
+***
+
+#### Get Cursor Toggle State
+    bool Pond_GetCursorToggleState(void)
+**Toggles the cursor by passed value. If passed true the cursor is shown, if false the cursor is hidden. Default is true.**
+- returns: if cursor is on or off
 
 ***
 
