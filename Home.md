@@ -499,8 +499,6 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
     } Pond_Sound;
 **Pond's data structure of a sound.**
 
-***
-
 #### Pond_Music
     typedef struct Pond_Music
     {
