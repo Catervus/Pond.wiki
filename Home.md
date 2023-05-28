@@ -303,12 +303,12 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 ### Enums
 
 **All Keyboard Keys**
-    typedef enum Pond_KeyboardKey
-    {
-	POND_KEYBOARD_KEY_UNKNOWN_0 = 0,
-	POND_KEYBOARD_KEY_UNKNOWN_1 = 1,
-	POND_KEYBOARD_KEY_UNKNOWN_2 = 2,
-	POND_KEYBOARD_KEY_UNKNOWN_3 = 3,
+        typedef enum Pond_KeyboardKey
+        {
+	    POND_KEYBOARD_KEY_UNKNOWN_0 = 0,
+	    POND_KEYBOARD_KEY_UNKNOWN_1 = 1,
+	    POND_KEYBOARD_KEY_UNKNOWN_2 = 2,
+	    POND_KEYBOARD_KEY_UNKNOWN_3 = 3,
 		 
 	POND_KEYBOARD_KEY_A = 4,
 	POND_KEYBOARD_KEY_B = 5,
