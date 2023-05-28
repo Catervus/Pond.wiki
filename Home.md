@@ -472,7 +472,7 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 ***
 
-### Make Controller Rumble
+#### Make Controller Rumble
     int Pond_ControllerRumble(int _msduration, float _lowfrequenceintensity, int _highfrequenceintensity)
 **When called gives feedback via controller rumble. Any successful call to this function will stop the current rumble effect. Calling this function with 0 intensity stops the current rumble effect.**
 - _msduration: the amount of time to rumble in Milliseconds (ms), min is 0 and max is 500
