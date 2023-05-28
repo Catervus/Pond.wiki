@@ -530,6 +530,85 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 ***
 
+#### Initialise Pond Audio System
+    int Pond_InitAudioSystem(int _numberofchannels, int _channelvolume, int _musicvolume)
+**Initialises the Pond Audio-System and sets settings. Needs to be called before playing sounds and should be called in the main when initialising the framework.**
+- _soundchannelcount: amount of channels to open, can be changed later (max defined with POND_SOUND_CHANNELS_MAX)
+- _channelvolume: default volume for all soundchannels (range is 0-128), can be changed later
+- _musicvolume: default volume for music (range is 0-128), can be changed later
+- returns: 1 if successful
+
+***
+
+#### Load Sound
+    Pond_Sound* Pond_LoadSound(char* _filepath, POND_AUDIO_FILE_TYPE _filetype, int _volume)
+**Loads a sound-file with given filetype and returns a Pond_Sound pointer. Returned pointer is allocated in memory, and should be freed with Pond_FreeSound.**
+- _filepath: the filepath of the sound file to load
+- _filetype: the filetype of the sound to load (currently supports only WAV- and OGG-files)
+- returns: the pointer to allocated Pond_Sound
+
+***
+
+#### Play Sound
+    int Pond_PlaySound(Pond_Sound* _p_sound, int _soundchannel)
+**Plays passed sound at passed soundchannel.**
+- _p_sound: the sound to play
+- _soundchannel: the soundchannel to play through
+- returns: 1 if successful, 0 if not
+
+***
+
+#### Pond_FreeSound
+    int Pond_FreeSound(Pond_Sound* _p_sound)
+**Frees allocated Pond_Sound pointer memory space. This HAS TO BE USED to free Pond_Music pointer, in comparison to doing it manually with free().**
+- _p_sound: the Pond_Sound pointer to free
+- returns: 1 if successful, 0 if not
+
+***
+
+#### Change Sound Volume
+    int Pond_ChangeSoundVolume(Pond_Sound* _p_sound, int _value)
+**Changes the volume of passed sound by the amount of the passed value. Increases sound's volume if a positive value gets passed and decreases it if a negative value is passed. Volume is clamped between 0 and 128.**
+- _p_sound: the sound to change the volume of
+- _value: the value by which amount to change the volume
+- returns: 1 if successful, 0 if not
+
+***
+
+#### Set Sound Volume
+    int Pond_SetSoundVolume(Pond_Sound* _p_sound, int _volume)
+**Sets the volume of the passed sound to the passed volume. Volume is clamped between 0-128.**
+- _p_sound: the sound to set the volume of
+- _volume: the volume to set the sound volume to
+- returns: 1 if successful, 0 if not
+
+***
+
+#### Get Sound Volume
+    int Pond_GetSoundVolume(Pond_Sound* _p_sound)
+**Returns the volume of the passed sound.**
+- _p_sound: the sound to get the volume of
+- returns: the volume of the sound, returns -1 if an error occurs
+
+***
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
