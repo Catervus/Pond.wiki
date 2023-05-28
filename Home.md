@@ -540,6 +540,8 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 ***
 
+## Sounds
+
 #### Load Sound
     Pond_Sound* Pond_LoadSound(char* _filepath, POND_AUDIO_FILE_TYPE _filetype, int _volume)
 **Loads a sound-file with given filetype and returns a Pond_Sound pointer. Returned pointer is allocated in memory, and should be freed with Pond_FreeSound.**
