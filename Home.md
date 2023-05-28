@@ -34,6 +34,8 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
     } Pond_Texture;
 
+***
+
 #### Pond_Sprite
     POND_API typedef struct Pond_Sprite
     {
@@ -46,6 +48,8 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 	    bool flipY;
 
     } Pond_Sprite;
+
+***
 
 #### Pond_Rect
     POND_API typedef struct Pond_Rect
@@ -499,6 +503,8 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
     } Pond_Sound;
 **Pond's data structure of a sound.**
 
+***
+
 #### Pond_Music
     typedef struct Pond_Music
     {
@@ -508,6 +514,8 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
     } Pond_Music;
 **Pond's data structure of a piece of music.**
+
+***
 
 ### Enums
 
