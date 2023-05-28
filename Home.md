@@ -423,4 +423,47 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 - _button: the controller button to check
 - returns: true if button is pressed, false if not
 
+***
+
+#### Get Joystick Angle
+    double Pond_GetJoyStickAngle(Pond_JoystickIndex _index)
+**Gets the angle of joystick with passed index in degrees where 0° is up, 90° right, 180° down and 270° left. (POND_JOYSTICK_INDEX_MAIN or POND_JOYSTICK_INDEX_SECONDARY)**
+- _index: the index of the joystick
+- returns: angle of joystick in degrees
+
+***
+
+#### Get Joystick Axis Vector
+    Pond_Vector2Float Pond_GetJoystickAxisVector(Pond_JoystickIndex _index)
+**Gets the current position of joystick with passed index as a Pond_Vector2Float. Example given: {0.5, 0.75}.**
+- _index: the index of the joystick (POND_JOYSTICK_INDEX_MAIN or POND_JOYSTICK_INDEX_SECONDARY)
+- returns: the current joystick's axis position
+
+***
+
+#### Get Joystick Axis Value
+    float Pond_GetJoystickAxisValue(Pond_JoystickAxis _axis, Pond_JoystickIndex _index)
+**Gets the current input (-1 to 1) on passed axis of joystick with passed index.**
+- _axis: the axis to get the input from (POND_JOYSTICK_AXIS_X or POND_JOYSTICK_AXIS_Y)
+- _index: the index of the joystick (POND_JOYSTICK_INDEX_MAIN for left Joystick or POND_JOYSTICK_INDEX_SECONDARY for right Joystick)
+- returns: the input of joystick on axis between -1 and 1
+
+***
+
+#### Set Joystick Deadzone Value
+    int Pond_SetJoystickDeadzoneValue(unsigned int _value)
+**Sets the current joystick deadzone value. Any input less than the deadzone value is not registered. Min for deadzone value is 0, max is 32767 (POND_JOYSTICK_DEADZONE_MAX).**
+- _value: the value to set deadzone value to
+- returns: 1 if successful
+
+***
+
+#### Get Joystick Deadzone Value
+    unsigned int Pond_GetJoystickDeadzoneValue(void)
+**Gets the current joystick deadzone value.**
+- returns: current joystick deadzone value
+
+
+
+
 
