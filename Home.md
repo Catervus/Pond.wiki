@@ -832,8 +832,33 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 **Checks if there is music paused.**
 - returns: 1 if there is music paused, 0 if not
 
+***
 
+## **Random**
 
+#### Set Random Seed
+    int Pond_SetRandomSystemSeed(unsigned int _seed)
+**Sets the seed used by the random system to generate random values. The default seed is set with time.**
+- _seed: the seed to use
+- returns: 1 if successful
+
+***
+
+#### Get Random Int
+    int Pond_GetRandomInt(int _min, int _max)
+**Gets a random integer value in between the passed min and max values. (Min and max values are INCLUSIVE)**
+- _min: the min of the random value range (inclusive)
+- _max: the max of the random value range (inclusive)
+- returns: random int value
+
+***
+
+#### Get Random Float
+    int float Pond_GetRandomFloat(float _min, float _max)
+**Gets a random float value in between the passed min and max values. (Min and max values are INCLUSIVE)**
+- _min: the min of the random value range (inclusive)
+- _max: the max of the random value range (inclusive)
+- returns: random float value
 
 
 
