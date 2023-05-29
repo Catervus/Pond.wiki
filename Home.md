@@ -594,6 +594,168 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 ***
 
+### Sound-Channel
+
+#### Set Channel Volume
+    int Pond_SetChannelVolume(int _soundchannel, int _volume)
+**Sets the volume of the passed channel (range is 0-128). Could fail if passed channel index is smaller then 0 or higher then highest channel index. Channel count can be checked with Pond_GetChannelCount().**
+- _channelindex: index of the channel to change volume
+- _volume: the volume to set the channel volume to
+- returns: returns 1 if successful, 0 if not (is the passed index in range of channel count?)
+
+***
+
+#### Get Channel Volume
+    int Pond_GetChannelVolume(int _soundchannel)
+**Returns the volume of passed channel**
+- _soundchannel: index of channel to get volume from
+- returns: volume of channel, returns -1 if unsuccessful (is the passed index in range of channel count?)
+
+***
+
+#### Change Channel Volume
+    int Pond_ChangeChannelVolume(int _soundchannel, int _value)
+**Changes the volume of passed channel by the amount of the passed value. Increases channel's volume if a positive value gets passed and decreases it if a negative value is passed. Volume is clamped between 0 and 128.**
+- _soundchannel: the channel to change the volume of
+- _value: the value by which amount to change the volume
+- returns: 1 if successful, 0 if not (is the passed index in range of channel count?)
+
+***
+
+#### Change All Channel Volumes
+    int Pond_ChangeAllChannelVolumes(int _value)
+**Changes the volume of all channels by the amount of the passed value. Increases channel's volume if a positive value gets passed and decreases it if a negative value is passed. Volume is clamped between 0 and 128.**
+- _value: the value by which amount to change the volume
+- returns: 1 if successful, 0 if not (are there channels? Channel count can be checked with Pond_GetChannelCount()
+
+***
+
+#### Pause Channel
+    int Pond_PauseChannel(int _soundchannel)
+**Pauses the passed channel if playing. Channel can be resumed with Pond_ResumeChannel, or by playing a new sound through this channel.**
+- _channelindex: index of channel to pause
+- returns: 1 if successful, 0 if not (is the passed index in range of channel count?)
+
+***
+
+#### Pause All Channels
+    int Pond_PauseAllChannels(void)
+**Pauses all playing sound-channels.**
+- returns: 1 if successful, 0 if not (are there channels? Channel count can be checked with Pond_GetChannelCount()
+
+***
+
+#### Resume Channel
+    int Pond_ResumeChannel(int _soundchannel)
+**Resumes the passed sound-channel.**
+- _soundchannel: index of channel to resume
+- returns: 1 if successful, 0 if not (is the passed index in range of channel count?)
+
+***
+
+#### Resume All Channels
+    int Pond_ResumeAllChannels(void)
+**Resumes all sound-channels.**
+- returns: 1 if successful, 0 if not (is the passed index in range of channel count?)
+
+***
+
+#### Stop Channel
+    int Pond_StopChannel(int _soundchannel)
+**Stops a playing channel. Unlike Pond_PauseChannel a stopped channel can't be resumed other then by playing a new sound in that channel.**
+- _soundchannel: index of channel to stop
+- returns: 1 if successful, 0 if not (is the passed index in range of channel count?)
+
+***
+
+#### Stop All Channels
+    int Pond_StopAllChannels(void)
+**Stops all playing channels. Unlike Pond_PauseChannel a stopped channel can't be resumed other then by playing a new sound in that channel.**
+- returns: 1 if successful, 0 if not (is the passed index in range of channel count?)
+
+***
+
+#### Is Channel Paused
+    int Pond_IsChannelPaused(int _soundchannel)
+**Returns if the passed channel is paused or not.**
+- _soundchannel: the index of the channel that is checked if it's paused or not
+- returns: 1 if channel is paused, 0 if not, -1 if something went wrong (is the passed index in range of channel count?)
+
+***
+
+#### Set Channel Count
+    int Pond_SetChannelCount(int _numberofchannels)
+**Sets the amount of sound-channels. If count is higher than previously opened channels, new channels are opened. If count is smaller then obsolete channels are closed and freed.**
+- _soundchannelcount: new count of sound-channels (max defined with POND_SOUND_CHANNELS_MAX)
+- returns: 1 if successful
+
+***
+
+#### Get Channel Count
+    int Pond_GetChannelCount(void)
+**Returns the amount of open sound-channels.**
+- returns: sound-channel count
+
+***
+
+#### Terminate All Channels
+    int Pond_TerminateAllChannels(void)
+**Terminates all open sound-channels. Afterwards open sound-channel count will be 0 since no channel is open anymore.**
+- returns: 1 if successful.
+
+***
+
+### Music
+
+#### Load Music
+    Pond_Music* Pond_LoadMusic(char* _filepath, POND_AUDIO_FILE_TYPE _filetype, int _volume, bool _loop)
+**Loads a music file with given filetype and returns a Pond_Music pointer. Returned pointer is allocated in memory, can be freed with Pond_FreeMusic.**
+- _filepath: the filepath
+- _filetype: the filetype of the sound to load
+- _volume: the volume of the loaded music (can be changed later)
+- _loop: if the music should loop or not (can be changed later)
+- returns: the pointer to allocated Pond_Music
+
+***
+
+#### Play Music
+    int Pond_PlayMusic(Pond_Music* _p_music)
+**Plays passed music through the music channel. Other music that is currently played will stop.**
+- _p_music: the music to play
+- returns: 1 if successful, 0 if not
+
+***
+
+#### Free Music
+    int Pond_FreeMusic(Pond_Music* _p_music)
+**Frees allocated Pond_Music pointer memory space. This HAS TO BE USED to free Pond_Music pointer, in comparison to doing it manually with free().**
+- _p_music: the pointer to free
+- returns: 1 if successful, 0 if not
+
+***
+
+#### Set Music Loop
+    int Pond_SetMusicLoop(Pond_Music* _p_music, bool _loop)
+- _p_music: the music to configure loop setting
+- _loop: the bool value to change music's loop setting to
+- returns: 1 if successful, 0 if not
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
