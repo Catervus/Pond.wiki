@@ -736,9 +736,101 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 #### Set Music Loop
     int Pond_SetMusicLoop(Pond_Music* _p_music, bool _loop)
+**Sets the passed music's loop setting by passed bool**
 - _p_music: the music to configure loop setting
 - _loop: the bool value to change music's loop setting to
 - returns: 1 if successful, 0 if not
+
+***
+
+#### Set Music Volume
+    int Pond_SetMusicVolume(Pond_Music* _p_music, int _volume)
+**Sets the volume of the passed music to the passed volume. Volume is clamped between 0-128.**
+- _p_music: the sound to set the volume of
+- _volume: the volume to set the sound volume to
+- returns: 1 if successful, 0 if not
+
+***
+
+#### Change Music Volume
+    int Pond_ChangeMusicVolume(Pond_Music* _p_music, int _value)
+**Changes the volume of passed music by the amount of the passed value. Increases music's volume if a positive value gets passed, and decreases it if a negative value is passed. Volume is clamped between 0 and 128.**
+- _p_music: the music to change the volume of
+- _value: the value by which amount to change the volume
+- returns: 1 if successful, 0 if not
+
+***
+
+#### Get Music Volume
+    int Pond_GetMusicVolume(Pond_Music* _p_music)
+**Returns the volume of the passed music.**
+- _p_music: the music to get the volume from
+- returns: the volume of the music, returns -1 if an error occurs
+
+***
+
+#### Set Music Channel Volume
+    int Pond_SetMusicChannelVolume(int _volume)
+**Sets the volume of the music channel. Volume is clamped between 0-128.**
+- _volume: the volume to set the music channel's volume to
+- returns: 1 if successful
+
+***
+
+#### Change Music Channel Volume
+    int Pond_ChangeMusicChannelVolume(int _value)
+**Changes the volume of the music channel by the amount of the passed value. Increases music channel's volume if a positive value gets passed and decreases it if a negative value is passed. Volume is clamped between 0 and 128.**
+- _value: the value by which amount to change the volume
+- returns: 1 if successful
+
+***
+
+#### Get Music Channel Volume
+    int Pond_GetMusicChannelVolume(void)
+**Returns the volume of the music channel.*
+- returns: volume of music channel
+
+***
+
+#### Get Mediate Music Volume
+    int Pond_GetMusicCombinedVolume(Pond_Music* _p_music)
+**Returns the volume which is played and results from the volume of the music that is being played and that of the music channel.**
+- returns: the actual music volume which is being played, returns -1 if an error occured
+
+***
+
+#### Pause Music
+    int Pond_PauseMusic(void)
+**Pauses current playing music. music can be resumed with Pond_ResumeMusic().**
+- returns: 1 if successful
+
+***
+
+#### Resume Music
+    int Pond_ResumeMusic(void)
+**Pauses current playing music. music can be resumed with Pond_ResumeMusic().**
+- returns: 1 if successful, 0 if there is no paused music
+
+***
+
+#### Stop Music
+    int Pond_StopMusic(void)
+**Stops the current playing Music. Music cannot be resumed (use Pond_PauseMusic() to pause music).**
+- returns: 1 if successful
+
+***
+
+#### Is Music Playing
+    int Pond_IsMusicPlaying(void)
+**Checks if there is music playing.**
+- returns: 1 if there is music playing, 0 if not
+
+***
+
+#### Is Music Paused
+    int Pond_IsMusicPaused(void)
+**Checks if there is music paused.**
+- returns: 1 if there is music paused, 0 if not
 
 
 
