@@ -860,6 +860,26 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 - _max: the max of the random value range (inclusive)
 - returns: random float value
 
+***
+
+## Window
+
+### Enums
+
+#### Window Mode
+    typedef enum Pond_WindowMode
+    {
+	    POND_WINDOW_MODE_WINDOWED = 0,
+	    POND_WINDOW_MODE_FULLSCREEN,
+	    POND_WINDOW_MODE_FULLSCREEN_WINDOWED,
+
+    } Pond_WindowMode;
+**Different window modes**
+
+***
+
+#### Set Window Size
+
 
 
 
