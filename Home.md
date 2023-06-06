@@ -931,7 +931,49 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 ### Window Position
 
 #### Set Window Pos
+    int Pond_SetWindowPos(int _x, int _y)
+**Sets the window's position on screen to passed values. Bounds of possible position are the combined bounds of all screens.**
+- _x: the x-pos to set the window's position to
+- _y: the y-pos to set the window's position to
+- returns: 1 if successful
 
+***
+
+#### Get Window Pos
+    Pond_Vector2Int Pond_GetWindowPos(void)
+**Gets the windows current position as Pond_Vector2Int.**
+- returns: windows current position
+
+***
+
+### Window Misc
+
+#### Set Window Title
+    int Pond_SetWindowTitle(char* _title)
+**Sets the window title to passed char pointer (array).**
+- _title: title to set the window title to
+- returns: 1 if successful
+
+***
+
+#### Get Window Title
+    char* Pond_GetWindowTitle(void)
+**Gets the current window title.**
+- returns: current window title as char pointer
+
+***
+
+#### Set Window Icon
+**Currently not supported.**
+
+***
+
+#### Toggle Window Border
+    int ToggleWindowBorder(bool _toggle)
+**Sets if the window border should be visible or not to passed value.**
+- _toggle: true to show border, false to hide border
+- returns: 1 if successful
+    
 
 
 
