@@ -878,7 +878,59 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 ***
 
+### Window Size
+
 #### Set Window Size
+    int Pond_SetWindowSize(int _width, int _height)
+**Sets the window's size to the passed values.**
+- _width: value to set the window's width to
+- _height: value to set the window's height to
+- returns: 1 if successful
+
+***
+
+#### Get Window Size
+    Pond_Vector2Int Pond_GetWindowSize(void)
+**Returns the window's current size as Pond_Vector2Int.**
+- returns: window's size as Pond_Vector2Int
+
+***
+
+#### Set Window Resizable
+    int Pond_SetWindowResizable(bool _flag)
+**Sets if the window should be resizable or not.**
+- _flag: true to make window resizable, false to make window NOT resizable
+- returns: 1 if successful
+
+***
+
+### Window Mode
+
+#### Set Window Mode
+    int Pond_SetWindowMode(Pond_WindowMode _windowmode)
+**Sets the window mode to passed mode. (POND_WINDOW_MODE_WINDOWED, POND_WINDOW_MODE_FULLSCREEN or POND_WINDOW_MODE_FULLSCREEN_WINDOWED)**
+- _windowmode: mode to set window mode to
+- returns: 1 if successful
+
+***
+
+#### Minimize Window
+    int Pond_MinimizeWindow(void)
+**Minimizes the window.**
+- returns: 1 if successful
+
+***
+
+#### Maximize Window
+    int Pond_MaximizeWindow(void)
+**Maximizes the window.**
+- returns: 1 if successful
+
+***
+
+### Window Position
+
+#### Set Window Pos
 
 
 
