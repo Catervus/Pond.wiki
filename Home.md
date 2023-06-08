@@ -1091,6 +1091,35 @@ Pond_Vector2Int Pond_GetTextDimensions(char* _p_text, Pond_Font* _p_font)
 **Gets the delta time. (Time that has passed since last frame).**
 - returns: delta time as double value
 
+***
+
+## Random
+
+#### Set Random System Seed
+    Pond_SetRandomSystemSeed(unsigned int _seed)
+**Sets the seed used by the random system to generate random values. The default seed is set with internal clock.**
+- _seed: the seed to use
+- returns: 1 if successful
+
+***
+
+#### Get Random Int
+    int Pond_GetRandomInt(int _min, int _max)
+**Gets a random integer value in between the passed min and max values. Min and max values are INCLUSIVE.**
+- _min: the min of the random value range (inclusive)
+- _max: the max of the random value range (inclusive)
+- returns: random int value
+
+***
+
+#### Get Random Float
+    int Pond_GetRandomFloat(float _min, float _max)
+**Gets a random floatvalue in between the passed min and max values. Min and max values are INCLUSIVE.**
+- _min: the min of the random value range (inclusive)
+- _max: the max of the random value range (inclusive)
+- returns: random float value
+
+***
 
 
 
