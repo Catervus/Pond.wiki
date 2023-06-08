@@ -1114,7 +1114,7 @@ Pond_Vector2Int Pond_GetTextDimensions(char* _p_text, Pond_Font* _p_font)
 
 #### Get Random Float
     int Pond_GetRandomFloat(float _min, float _max)
-**Gets a random floatvalue in between the passed min and max values. Min and max values are INCLUSIVE.**
+**Gets a random float value in between the passed min and max values. Min and max values are INCLUSIVE.**
 - _min: the min of the random value range (inclusive)
 - _max: the max of the random value range (inclusive)
 - returns: random float value
