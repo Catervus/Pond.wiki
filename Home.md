@@ -974,8 +974,122 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 - _toggle: true to show border, false to hide border
 - returns: 1 if successful
     
+***
 
+## **Text Rendering**
 
+### Structs
+
+#### Font
+    typedef struct Pond_Font
+    {
+	    TTF_Font* p_fontData;
+	    SDL_Texture* p_textureData;
+	    SDL_Rect glyphs[POND_FONT_MAX_GLYPHS];
+
+    } Pond_Font;
+**Struct representing a font object**
+
+***
+
+#### Load Font
+    Pond_Font* Pond_LoadFont(char* _filepath)
+**Loads the passed font file, allocates memory for a Pond_Fond variable and returns pointer to it. Free Pond_Fond pointer with Pond_DeleteFont.**
+- _filename: filepath of the font file to load
+- returns: pointer to a Pond_Font
+
+***
+
+#### Delete Font
+    int Pond_DeleteFont(Pond_Font* _p_font)
+**Frees a Pond_Font from memory. Afterwards pointer pointing to that memory can be nulled. This function should to be used over using free() manually in order to free all allocated memory properly.**
+- _p_font: the Pond_Font to delete
+- returns: 1 if successful
+
+***
+
+#### Draw Text
+    int Pond_DrawText(char* _p_text, int _x, int _y, Pond_Colour _colour, float _xscale, float _yscale, Pond_Font* _p_font)
+**Draws passed text with passed settings and with passed font. For more options use Pond_DrawTextAdvanced.**
+- _p_text: the text to draw
+- _x: x pos to draw text at
+- _y: y pos to draw text at
+- _colour: colour to draw text with
+- _xscale: x scale to draw text with
+- _yscale: y scale to draw text with
+- _p_font: font to draw text with
+- returns: 1 if successful
+
+***
+
+#### Draw Text Advanced
+    int Pond_DrawTextAdvanced(char* _p_text, int _x, int _y, Pond_Colour _colour, float _xscale, float _yscale, Pond_Font* _p_font, int _rotationangle, Pond_Vector2Int _rotationanchor)
+**Draws passed text with passed advanced settings and with passed font. For less options use Pond_DrawText.**
+- _p_text: text to draw
+- _x: x pos to draw text at
+- _y: y pos to draw text at
+- _colour: colour to draw text with
+- _xscale: x scale to draw text with
+- _yscale: y scale to draw text with
+- _p_font: font to draw text with
+- _rotationangle: angle at which to draw text
+- _rotationanchor: anchor of the rotation, 0|0 is top left of the text
+- returns: 1 if successful
+
+***
+
+#### Draw Text Special
+    int Pond_DrawTextSpecial(char* _p_text, int _x, int _y, Pond_Colour _colour, float _xscale, float _yscale, Pond_Font* _p_font, int _rotationangles[], Pond_Vector2Int _rotationanchors[])
+**Draws passed text with passed font and each character with corresponding angle around anchor.**
+- _p_text: text to draw
+- _x: x pos to draw text at
+- _y: y pos to draw text at
+- _colour: colour to draw text with
+- _xscale: x scale to draw text with
+- _yscale: y scale to draw text with
+- _p_font: font to draw text with
+- _rotationangle: angles at which to draw each character
+- _rotationanchor: anchor at which to rotate each character
+- returns: 1 if successful
+
+***
+
+#### Get Text Dimensions
+Pond_Vector2Int Pond_GetTextDimensions(char* _p_text, Pond_Font* _p_font)
+**Gets dimensions of passed text with passed font as Pond_Vector2Int.**
+- _p_text: text of which to get the dimensions from
+- _p_font: font of the text of which to get the dimensions from
+- returns: dimensions of passed text with font
+
+***
+
+## FPS
+
+#### Get Current FPS
+**Gets the current FPS.**
+- returns: FPS as int value
+
+***
+
+#### Set FPS Cap
+    int Pond_SetFPSCap(int _fpscap)
+**Sets the FPS cap starting from next frame.**
+- _fpscap: value to cap FPS at
+- returns: 1 if successful
+
+***
+
+#### Get FPS Cap
+    int Pond_GetFPSCap(void)
+**Gets the current FPS cap. If FPS cap is changed on the same frame, it has not updated yet and thus this function will return the old FPS cap.**
+- returns: FPS cap as int value
+
+***
+
+#### Get Delta Time
+    double Pond_GetDeltaTime(void)
+**Gets the delta time. (Time that has passed since last frame).**
+- returns: delta time as double value
 
 
 
