@@ -37,6 +37,7 @@ Lorem Ipsum
 	    return 0;
     }
     
+For an easy start there is a Demo main.c file available.
 
 ## **Rendering**
 
