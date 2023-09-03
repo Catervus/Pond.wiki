@@ -26,6 +26,11 @@ Lorem Ipsum
 1. Create a 'C' file with the main function. Declare and initialise 3 functions. These will be the 'Start', 'Update' and 'Draw' function.
 2. To initialise Pond call the "Pond_Init" function and pass the Start, Update and Draw functions address. Example given: `Pond_Init(&Init, &Update, &Draw);`
 3. To start Pond and open a window call the "Pond_Run" function. Pass the FPS cap (a negative number or 0 will result in no FPS cap), the screen width, height, the window name and if the console window used for debugging should be shown or not. Example given: `Pond_Run(0, SCREEN_WIDTH, SCREEN_HEIGHT, "Pond Window Demo", true);`
+4. To use the Pond Audio System call the "Pond_InitAudioSystem" function and pass the given values. This method should be called before the "Pond_Run" function is called.
+
+An example main function could look as follows
+    int Pond_SetRenderClearColour(Pond_Colour _col)
+    
 
 ## **Rendering**
 
