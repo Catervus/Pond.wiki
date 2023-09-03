@@ -21,7 +21,8 @@ Lorem Ipsum
 ***
 
 ### How to use Pond
-
+    
+For an easy start there is a demo main.c file available.
 
 1. Create a 'C' file with the main function. Declare and initialise 3 functions. These will be the 'Start', 'Update' and 'Draw' function.
 2. To initialise Pond call the "Pond_Init" function and pass the Start, Update and Draw functions address. Example given: `Pond_Init(&Init, &Update, &Draw);`
@@ -36,8 +37,7 @@ Lorem Ipsum
 	    Pond_Run(0, SCREEN_WIDTH, SCREEN_HEIGHT, "Pond Window Demo", true);
 	    return 0;
     }
-    
-For an easy start there is a Demo main.c file available.
+
 
 ## **Rendering**
 
