@@ -24,7 +24,7 @@ Lorem Ipsum
 
 Create a 'C' file with the main function. Declare and initialise 3 functions. These will be the 'Start', 'Update' and 'Draw' function.
 To initialise Pond call the "Pond_Init" function and pass the Start, Update and Draw functions address. Example given:
-    int Pond_Init(&Init, &Update, &Draw)
+    int Pond_Init()
 
 ## **Rendering**
 
