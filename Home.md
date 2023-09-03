@@ -2,7 +2,29 @@
 
 ## **How to get started**
 
+### Download
+
+1. Go to the main branch and download ReleaseFiles.zip
+
+2. Extract the files inside a folder in which you want your project to be. That folder will be your solution folder.
+
+3. With the "GenerateVS2019Projects.bat" file you can generate a Visual Studio 2019 project with all setup settings and properties as specified in the "premake5.lua" file.
+
+4. You can change the project name by going inside the "premake5.lua" file and: 
+- changing the workspace from "YourProject" to your project name (this will be the sulution name) - changing the project from "YourProject" to your project name (this will be the Visual Studio project name) 
+- changing the the location from "YourProject" to your project name (this will be the name of the project folder)
+Don't forget to save the "premake5.lua" file!
+
+5. Start the "GenerateVS2019Projects.bat" file. It should open a command line and generate your Visual Studio 2019 solution and project.
 Lorem Ipsum
+
+***
+
+### How to use Pond
+
+Create a 'C' file with the main function. Declare and initialise 3 functions. These will be the 'Start', 'Update' and 'Draw' function.
+To initialise Pond call the "Pond_Init" function and pass the Start, Update and Draw functions address. Example given:
+    Pond_Init(&Init, &Update, &Draw);
 
 ## **Rendering**
 
